@@ -1,0 +1,43 @@
+.grid-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.grid-title {
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.grid-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.grid-table th {
+  background: #0b5ed7;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.grid-table td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.grid-table tr:hover {
+  background: #f5f7fa;
+}
+
+.grid-table thead {
+  position: sticky;
+  top: 0;
+}
+/* to highlight total row */
+.highlight-row {
+  font-weight: bold;
+  background: #eef3ff;
+}
